@@ -1,0 +1,98 @@
+Area,ABM,Zone,ZBM,Year_Week,Avg Visits per TBM per Day,COR Retailer Visits Ratio,Distributor Retailer Visits Ratio,Workday Completion %
+Central,Rajesh Pawar,Aurangabad,Sunil Lingade,2026-14,2.33,0.0,20.0,20.0
+Central,Rajesh Pawar,Aurangabad,Sunil Lingade,2026-15,1.69,32.97,16.48,22.22
+Central,Rajesh Pawar,Aurangabad,Sunil Lingade,2026-16,1.43,3.9,12.99,11.11
+Central,Rajesh Pawar,Aurangabad,Sunil Lingade,2026-17,1.94,0.0,20.0,0.0
+Central,Rajesh Pawar,Bilaspur,Rajveer Singh,2026-14,2.05,41.46,0.0,0.0
+Central,Rajesh Pawar,Bilaspur,Rajveer Singh,2026-15,1.9,45.61,7.02,0.0
+Central,Rajesh Pawar,Bilaspur,Rajveer Singh,2026-16,3.15,30.16,0.0,75.0
+Central,Rajesh Pawar,Bilaspur,Rajveer Singh,2026-17,2.0,62.5,16.67,25.0
+Central,Rajesh Pawar,Nagpur,Harshad Patil,2026-14,5.0,0.0,0.0,100.0
+Central,Rajesh Pawar,Nagpur,Harshad Patil,2026-16,0.5,0.0,33.33,0.0
+Central,Rajesh Pawar,Nagpur,Harshad Patil,2026-17,0.67,0.0,0.0,0.0
+Central,Rajesh Pawar,Nashik,Shivaji Jaware,2026-14,5.5,0.0,100.0,100.0
+Central,Rajesh Pawar,Nashik,Shivaji Jaware,2026-15,1.33,0.0,0.0,0.0
+Central,Rajesh Pawar,Nashik,Shivaji Jaware,2026-16,2.5,0.0,30.0,0.0
+Central,Rajesh Pawar,Nashik,Shivaji Jaware,2026-17,2.0,0.0,2.78,0.0
+Central,Rajesh Pawar,Raipur,Pawan Sable,2026-14,1.8,100.0,88.89,0.0
+Central,Rajesh Pawar,Raipur,Pawan Sable,2026-15,1.4,100.0,95.24,33.33
+Central,Rajesh Pawar,Raipur,Pawan Sable,2026-16,2.6,100.0,100.0,100.0
+Central,Rajesh Pawar,Raipur,Pawan Sable,2026-17,1.22,100.0,90.91,0.0
+Central,Rajesh Pawar,Sangli,Jitendra Shelake,2026-14,4.22,68.42,28.95,50.0
+Central,Rajesh Pawar,Sangli,Jitendra Shelake,2026-15,2.25,43.21,1.23,33.33
+Central,Rajesh Pawar,Sangli,Jitendra Shelake,2026-16,2.27,67.89,41.28,12.5
+Central,Rajesh Pawar,Sangli,Jitendra Shelake,2026-17,3.0,60.32,46.03,14.29
+East,Prashant Mishra,OD_JH_BR,Shashi Shekhar,2026-14,0.92,69.7,63.64,0.0
+East,Prashant Mishra,OD_JH_BR,Shashi Shekhar,2026-15,1.67,47.5,48.75,12.5
+East,Prashant Mishra,OD_JH_BR,Shashi Shekhar,2026-16,1.59,51.16,46.51,0.0
+East,Prashant Mishra,OD_JH_BR,Shashi Shekhar,2026-17,1.06,42.11,26.32,0.0
+East,Prashant Mishra,WB_AS_NE,Baju Das,2026-14,1.0,56.67,0.0,0.0
+East,Prashant Mishra,WB_AS_NE,Baju Das,2026-15,0.79,52.63,0.0,0.0
+East,Prashant Mishra,WB_AS_NE,Baju Das,2026-16,1.19,50.0,0.0,0.0
+East,Prashant Mishra,WB_AS_NE,Baju Das,2026-17,2.42,72.41,0.0,12.5
+North,Harnek Josan,Jaipur,Ravindra Jat,2026-15,3.0,0.0,100.0,100.0
+North,Harnek Josan,Jaipur,Ravindra Jat,2026-16,1.17,0.0,42.86,0.0
+North,Harnek Josan,Jaipur,Ravindra Jat,2026-17,1.0,0.0,100.0,0.0
+North,Harnek Josan,Karnal,Kuldip Duhan,2026-14,1.28,30.43,86.96,0.0
+North,Harnek Josan,Karnal,Kuldip Duhan,2026-15,1.13,16.39,32.79,11.11
+North,Harnek Josan,Karnal,Kuldip Duhan,2026-16,1.88,18.99,35.44,42.86
+North,Harnek Josan,Karnal,Kuldip Duhan,2026-17,2.38,26.0,42.0,42.86
+North,Harnek Josan,Lucknow,Devendra Pratap,2026-15,1.0,0.0,0.0,0.0
+North,Harnek Josan,Ludhiana,Narinder Saini,2026-14,0.43,15.38,0.0,0.0
+North,Harnek Josan,Ludhiana,Narinder Saini,2026-15,0.5,13.33,0.0,0.0
+North,Harnek Josan,Ludhiana,Narinder Saini,2026-16,0.5,13.33,0.0,0.0
+North,Harnek Josan,Ludhiana,Narinder Saini,2026-17,1.11,0.0,0.0,0.0
+South 1,Roshan Michael Rebello,Bellary,Dinesh Naik,2026-14,6.44,0.0,0.0,33.33
+South 1,Roshan Michael Rebello,Bellary,Dinesh Naik,2026-15,4.17,0.0,0.0,40.0
+South 1,Roshan Michael Rebello,Bellary,Dinesh Naik,2026-16,4.43,0.75,0.0,40.0
+South 1,Roshan Michael Rebello,Bellary,Dinesh Naik,2026-17,6.83,9.76,0.0,33.33
+South 1,Roshan Michael Rebello,Coimbatore,Raja C,2026-14,2.26,3.16,10.53,28.57
+South 1,Roshan Michael Rebello,Coimbatore,Raja C,2026-15,2.26,12.3,0.0,11.11
+South 1,Roshan Michael Rebello,Coimbatore,Raja C,2026-16,4.21,25.18,1.08,45.45
+South 1,Roshan Michael Rebello,Coimbatore,Raja C,2026-17,3.3,5.05,6.06,30.0
+South 1,Roshan Michael Rebello,Davangere,Keshav K,2026-14,2.35,76.6,14.89,25.0
+South 1,Roshan Michael Rebello,Davangere,Keshav K,2026-15,3.25,26.5,8.55,16.67
+South 1,Roshan Michael Rebello,Davangere,Keshav K,2026-16,2.35,36.28,14.16,0.0
+South 1,Roshan Michael Rebello,Davangere,Keshav K,2026-17,2.67,39.58,2.08,33.33
+South 1,Roshan Michael Rebello,Salem,Vinothkumar,2026-14,2.39,0.0,48.84,0.0
+South 1,Roshan Michael Rebello,Salem,Vinothkumar,2026-15,3.8,27.19,20.18,33.33
+South 1,Roshan Michael Rebello,Salem,Vinothkumar,2026-16,5.67,17.16,23.04,100.0
+South 1,Roshan Michael Rebello,Salem,Vinothkumar,2026-17,3.11,14.29,19.64,0.0
+South 1,Roshan Michael Rebello,Sindhanur,Giramallappa Padanad,2026-14,11.6,0.0,0.0,100.0
+South 1,Roshan Michael Rebello,Sindhanur,Giramallappa Padanad,2026-15,2.17,0.0,19.23,0.0
+South 1,Roshan Michael Rebello,Sindhanur,Giramallappa Padanad,2026-16,2.23,41.03,1.28,14.29
+South 1,Roshan Michael Rebello,Sindhanur,Giramallappa Padanad,2026-17,3.72,25.37,2.99,16.67
+South 2,Acholu Sreenivasulu Reddy,Hyderabad,Sandeep Reddy Yeruva,2026-14,1.73,0.0,0.0,0.0
+South 2,Acholu Sreenivasulu Reddy,Hyderabad,Sandeep Reddy Yeruva,2026-15,2.76,0.0,1.45,40.0
+South 2,Acholu Sreenivasulu Reddy,Hyderabad,Sandeep Reddy Yeruva,2026-16,2.1,0.0,16.67,0.0
+South 2,Acholu Sreenivasulu Reddy,Hyderabad,Sandeep Reddy Yeruva,2026-17,4.89,0.0,15.91,33.33
+South 2,Acholu Sreenivasulu Reddy,Khammam,"Burugupalli, Venkata Dhanunjay",2026-14,1.46,0.0,0.0,25.0
+South 2,Acholu Sreenivasulu Reddy,Khammam,"Burugupalli, Venkata Dhanunjay",2026-15,2.17,0.0,0.0,16.67
+South 2,Acholu Sreenivasulu Reddy,Khammam,"Burugupalli, Venkata Dhanunjay",2026-16,1.08,0.0,0.0,12.5
+South 2,Acholu Sreenivasulu Reddy,Khammam,"Burugupalli, Venkata Dhanunjay",2026-17,1.58,0.0,0.0,0.0
+South 2,Acholu Sreenivasulu Reddy,Kurnool,Prasanna Kumar,2026-15,2.22,0.0,5.0,0.0
+South 2,Acholu Sreenivasulu Reddy,Kurnool,Prasanna Kumar,2026-16,2.08,0.0,10.0,0.0
+South 2,Acholu Sreenivasulu Reddy,Kurnool,Prasanna Kumar,2026-17,4.17,0.0,2.0,25.0
+South 2,Acholu Sreenivasulu Reddy,Nellore,Baba Fakruddin K,2026-14,2.2,0.0,0.0,20.0
+South 2,Acholu Sreenivasulu Reddy,Nellore,Baba Fakruddin K,2026-15,1.98,0.0,0.0,14.29
+South 2,Acholu Sreenivasulu Reddy,Nellore,Baba Fakruddin K,2026-16,1.08,0.0,0.0,0.0
+South 2,Acholu Sreenivasulu Reddy,Nellore,Baba Fakruddin K,2026-17,1.59,0.0,0.0,0.0
+South 2,Acholu Sreenivasulu Reddy,Rajahmundry,Syam Prasad Bethapudi,2026-14,2.06,100.0,0.0,33.33
+South 2,Acholu Sreenivasulu Reddy,Rajahmundry,Syam Prasad Bethapudi,2026-15,1.38,80.65,0.0,0.0
+South 2,Acholu Sreenivasulu Reddy,Rajahmundry,Syam Prasad Bethapudi,2026-16,1.38,72.73,0.0,0.0
+South 2,Acholu Sreenivasulu Reddy,Rajahmundry,Syam Prasad Bethapudi,2026-17,2.0,88.1,0.0,28.57
+South 2,Acholu Sreenivasulu Reddy,Suryapet,Kiran Kumar Jami,2026-14,0.97,86.21,0.0,0.0
+South 2,Acholu Sreenivasulu Reddy,Suryapet,Kiran Kumar Jami,2026-15,1.28,97.56,17.07,0.0
+South 2,Acholu Sreenivasulu Reddy,Suryapet,Kiran Kumar Jami,2026-16,1.15,82.61,10.87,12.5
+South 2,Acholu Sreenivasulu Reddy,Vijayawada,Shyam Kumar Seelam,2026-14,1.0,0.0,0.0,0.0
+South 2,Acholu Sreenivasulu Reddy,Vijayawada,Shyam Kumar Seelam,2026-15,1.5,0.0,0.0,0.0
+South 2,Acholu Sreenivasulu Reddy,Vijayawada,Shyam Kumar Seelam,2026-16,0.75,0.0,5.56,0.0
+South 2,Acholu Sreenivasulu Reddy,Vijayawada,Shyam Kumar Seelam,2026-17,2.42,0.0,0.0,0.0
+West,Harnek Josan,Ahmedabad,Mohit Dangariya,2026-14,1.5,0.0,57.41,0.0
+West,Harnek Josan,Ahmedabad,Mohit Dangariya,2026-15,2.31,0.0,60.36,25.0
+West,Harnek Josan,Ahmedabad,Mohit Dangariya,2026-16,1.36,0.0,73.47,0.0
+West,Harnek Josan,Ahmedabad,Mohit Dangariya,2026-17,2.5,0.0,40.0,50.0
+West,Harnek Josan,Indore,Rohit Gupta,2026-14,1.17,0.0,0.0,0.0
+West,Harnek Josan,Indore,Rohit Gupta,2026-15,0.85,0.0,17.65,0.0
+West,Harnek Josan,Indore,Rohit Gupta,2026-16,0.94,0.0,13.33,0.0
+West,Harnek Josan,Indore,Rohit Gupta,2026-17,1.0,0.0,44.44,0.0

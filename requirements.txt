@@ -1,0 +1,32 @@
+# Orchestration & Agents
+langchain
+langchain-community
+langchain-core
+langgraph
+langsmith
+
+# AI Models & Embeddings
+anthropic
+ollama
+sentence-transformers
+transformers
+huggingface_hub
+
+# API & Web Frameworks
+fastapi
+uvicorn
+streamlit
+chainlit
+
+# Data Handling
+pandas
+numpy
+pymongo
+SQLAlchemy
+pyarrow
+
+# Utilities
+python-dotenv
+pydantic
+httpx
+tqdm
